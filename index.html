@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualização da Carta</title>
+    
+    <style>
+        /* Removemos margens padrão e configuramos a tela inteira */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: #1a1a1a; /* Um fundo escuro para destacar a imagem (opcional) */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Configuração da imagem para ser totalmente responsiva */
+        img {
+            max-width: 100%;
+            max-height: 100vh;
+            object-fit: contain; /* Garante que a imagem inteira apareça sem cortar ou esticar */
+        }
+    </style>
+</head>
+<body>
+
+    <img src="carta.jpg" alt="Imagem da carta">
+
+</body>
+</html>
